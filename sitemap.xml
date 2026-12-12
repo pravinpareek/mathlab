@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lessons are served from lesson.html?id=... (a single page parameterised by query string),
+  so individual lessons are not separate crawlable URLs and are intentionally not listed here.
+  The curriculum page links every lesson and is the canonical entry point for discovery.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pravinpareek.github.io/mathlab/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://pravinpareek.github.io/mathlab/curriculum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pravinpareek.github.io/mathlab/formulas.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pravinpareek.github.io/mathlab/lesson.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

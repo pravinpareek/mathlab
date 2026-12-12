@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pravinpareek.github.io/mathlab/sitemap.xml
